@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F0C29</color>
+    <color name="primary">#8E2DE2</color>
+    <color name="secondary">#4A00E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="gray">#AAAAAA</color>
+    <color name="bg_home">#0D0D0D</color>
+    <color name="card_dark">#1A123A</color>
+    <color name="text_muted">#B3FFFFFF</color>
+    <color name="accent_purple">#9345FF</color>
+    <color name="search_bg">#1AFFFFFF</color>
+</resources>

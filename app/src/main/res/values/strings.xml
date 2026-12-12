@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">aplikasi Event Konser</string>
+    <string name="error_read_event">Gagal membaca data event</string>
+    <string name="error_server_connection">Gagal konek server database</string>
+
+    <string name="greeting_user">Hi, %1$s</string>
+
+    <string name="logout_title">Logout</string>
+    <string name="logout_message">Yakin ingin keluar?</string>
+    <string name="yes">Ya</string>
+    <string name="cancel">Batal</string>
+
+    <string name="artist_siksa_kubur">Siksa Kubur</string>
+    <string name="artist_burgerkill">Burgerkill</string>
+    <string name="artist_the_sigit">The Sigit</string>
+    <string name="artist_feast">.Feast</string>
+    <string name="artist_barasuara">Barasuara</string>
+
+    <!-- Tambahan untuk Rekap Transaksi -->
+    <string name="hint_start_date">Tanggal Mulai</string>
+    <string name="hint_end_date">Tanggal Akhir</string>
+    <string name="rekap_transaksi">Rekap Transaksi</string>
+    <string name="tampilkan_rekap">Tampilkan Rekap</string>
+    <string name="daftar_rekap_transaksi">Daftar Rekap Transaksi</string>
+    <string name="lihat_semua_riwayat">Lihat semua riwayat &amp; filter</string>
+</resources>

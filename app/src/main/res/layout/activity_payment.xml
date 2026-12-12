@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D"
+    android:padding="20dp">
+
+    <!-- Header Toolbar Sederhana -->
+    <RelativeLayout
+        android:id="@+id/headerPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <ImageView
+            android:id="@+id/btnBackPayment"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:contentDescription="Kembali"
+            android:src="@drawable/ic_arrowback"
+            app:tint="#FFF" />
+
+        <TextView
+            android:id="@+id/txtPaymentTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:text="Pembayaran QRIS"
+            android:textColor="#FFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- Konten Utama -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/btnDonePayment"
+        android:layout_below="@id/headerPayment"
+        android:layout_marginTop="20dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <!-- Instruksi -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scan Kode QR Untuk Bayar"
+                android:textColor="#B3FFFFFF"
+                android:textSize="14sp" />
+
+            <!-- Nama Event Dinamis -->
+            <TextView
+                android:id="@+id/txtPaymentEventTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="#9345FF"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                tools:text="PESTAPORA 2024" />
+
+            <!-- Kartu QRIS -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardQRIS"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="25dp"
+                app:cardElevation="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="25dp">
+
+                    <!-- Logo QRIS simulated -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="QRIS"
+                        android:textColor="#000"
+                        android:textSize="24sp"
+                        android:textStyle="bold|italic" />
+
+                    <!-- GAMBAR QRIS UTAMA -->
+                    <ImageView
+                        android:id="@+id/imgActualQRIS"
+                        android:layout_width="260dp"
+                        android:layout_height="260dp"
+                        android:layout_marginTop="15dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_qris_sample" />
+
+                    <!-- Divider tipis -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="20dp"
+                        android:background="#1A000000" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:text="TOTAL BAYAR"
+                        android:textColor="#66000000"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <!-- TOTAL HARGA Dinamis -->
+                    <TextView
+                        android:id="@+id/txtTotalPayment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#000"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        tools:text="Rp 650.000" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:text="Gunakan aplikasi Dana, OVO, GoPay, atau M-Banking Anda untuk memindai kode di atas."
+                android:textColor="#80FFFFFF"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Tombol Selesai -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDonePayment"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="10dp"
+        android:text="Saya Sudah Bayar"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:backgroundTint="#9345FF"
+        app:cornerRadius="15dp" />
+
+</RelativeLayout>

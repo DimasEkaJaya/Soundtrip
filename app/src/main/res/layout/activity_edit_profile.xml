@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/btnBackEdit"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="Kembali"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrowback"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Edit Identitas"
+            android:textColor="#FFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginBottom="14dp"
+                app:cardBackgroundColor="#1A1B23"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#9345FF"
+                app:strokeWidth="1dp">
+
+                <ImageView
+                    android:id="@+id/imgProfilePreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="Preview foto profil"
+                    android:scaleType="centerCrop"
+                    android:src="@android:color/transparent" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChoosePhoto"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginBottom="18dp"
+                android:text="Pilih Foto Profil"
+                android:textAllCaps="false"
+                app:backgroundTint="#1A1B23"
+                app:cornerRadius="15dp"
+                app:strokeColor="#9345FF"
+                app:strokeWidth="1dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/etEditName"
+                android:layout_marginTop="8dp"
+                android:text="Nama Lengkap"
+                android:textColor="#B3FFFFFF" />
+
+            <EditText
+                android:id="@+id/etEditName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/bg_search"
+                android:autofillHints="name"
+                android:hint="Nama Lengkap"
+                android:inputType="textPersonName"
+                android:paddingHorizontal="15dp"
+                android:textColor="#FFF"
+                android:textColorHint="#757575" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/etEditEmail"
+                android:layout_marginTop="15dp"
+                android:text="Email"
+                android:textColor="#B3FFFFFF" />
+
+            <EditText
+                android:id="@+id/etEditEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/bg_search"
+                android:autofillHints="emailAddress"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:paddingHorizontal="15dp"
+                android:textColor="#FFF"
+                android:textColorHint="#757575" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/etEditPassword"
+                android:layout_marginTop="15dp"
+                android:text="Password Baru"
+                android:textColor="#B3FFFFFF" />
+
+            <EditText
+                android:id="@+id/etEditPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@drawable/bg_search"
+                android:autofillHints="password"
+                android:hint="Kosongkan jika tidak ganti password"
+                android:inputType="textPassword"
+                android:paddingHorizontal="15dp"
+                android:textColor="#FFF"
+                android:textColorHint="#757575" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/etEditAddress"
+                android:layout_marginTop="15dp"
+                android:text="Alamat Rumah"
+                android:textColor="#B3FFFFFF" />
+
+            <EditText
+                android:id="@+id/etEditAddress"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/bg_search"
+                android:autofillHints="postalAddress"
+                android:gravity="top"
+                android:hint="Alamat Rumah"
+                android:inputType="textPostalAddress|textMultiLine"
+                android:padding="15dp"
+                android:textColor="#FFF"
+                android:textColorHint="#757575" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaveProfile"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="20dp"
+        android:text="Simpan Perubahan"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        app:backgroundTint="#9345FF"
+        app:cornerRadius="15dp" />
+</LinearLayout>

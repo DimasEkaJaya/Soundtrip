@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_report">Laporan Transaksi</string>
+    <string name="label_filter">Filter Data</string>
+    <string name="label_start_date">Tanggal Mulai</string>
+    <string name="label_end_date">Tanggal Akhir</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="label_total_ticket">Total Tiket</string>
+    <string name="label_total_revenue">Total Pendapatan</string>
+    <string name="label_total_cancel">Total Batal</string>
+
+    <string name="btn_export_pdf">Export PDF</string>
+    <string name="btn_export_excel">Export Excel</string>
+
+    <string name="col_no">No</string>
+    <string name="col_invoice">Invoice</string>
+    <string name="col_name">Nama</string>
+    <string name="col_event">Event</string>
+    <string name="col_qty">Qty</string>
+    <string name="col_total">Total</string>
+    <string name="col_status">Status</string>
+
+    <string name="msg_select_date">Pilih tanggal terlebih dahulu</string>
+    <string name="msg_fetch_failed">Gagal mengambil data</string>
+    <string name="msg_server_error">Terjadi kesalahan pada server</string>
+    <string name="msg_invalid_data">Format data tidak valid</string>
+    <string name="msg_no_data">Tidak ada data transaksi</string>
+    <string name="msg_no_export_data">Tidak ada data untuk diekspor</string>
+</resources>

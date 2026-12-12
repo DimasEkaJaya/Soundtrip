@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1A1B23"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Handle Bar -->
+    <View
+        android:layout_width="45dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:background="#33FFFFFF" />
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Filter"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/btnResetTab"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="Reset Tab"
+            android:textColor="#FF5E5E"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- Tab Layout -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayoutFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@android:color/transparent"
+        app:tabIndicatorColor="#9345FF"
+        app:tabSelectedTextColor="#9345FF"
+        app:tabTextColor="#B3FFFFFF">
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lokasi" />
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tipe" />
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Genre" />
+    </com.google.android.material.tabs.TabLayout>
+
+    <!-- Kontainer Isi (Stacked) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:layout_marginTop="10dp">
+
+        <!-- LOKASI -->
+        <LinearLayout
+            android:id="@+id/layoutLokasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <RelativeLayout android:id="@+id/rowJakarta" android:layout_width="match_parent" android:layout_height="60dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="Jakarta" android:textColor="#FFFFFF" android:textSize="16sp" />
+                <ImageView android:id="@+id/uncheckJakarta" android:layout_width="22dp" android:layout_height="22dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_circle_outline" />
+                <!-- Menggunakan Titik Putih dengan Tint Ungu -->
+                <ImageView android:id="@+id/checkJakarta" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_dot_white" app:tint="#9345FF" android:visibility="gone"/>
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#1AFFFFFF" />
+
+            <RelativeLayout android:id="@+id/rowBandung" android:layout_width="match_parent" android:layout_height="60dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="Bandung" android:textColor="#FFFFFF" android:textSize="16sp" />
+                <ImageView android:id="@+id/uncheckBandung" android:layout_width="22dp" android:layout_height="22dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_circle_outline" />
+                <ImageView android:id="@+id/checkBandung" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_dot_white" app:tint="#9345FF" android:visibility="gone"/>
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#1AFFFFFF" />
+        </LinearLayout>
+
+        <!-- TIPE -->
+        <LinearLayout
+            android:id="@+id/layoutTipe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <RelativeLayout android:id="@+id/rowGigs" android:layout_width="match_parent" android:layout_height="60dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="Gigs" android:textColor="#FFFFFF" android:textSize="16sp" />
+                <ImageView android:id="@+id/uncheckGigs" android:layout_width="22dp" android:layout_height="22dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_circle_outline" />
+                <ImageView android:id="@+id/checkGigs" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_dot_white" app:tint="#9345FF" android:visibility="gone"/>
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#1AFFFFFF" />
+        </LinearLayout>
+
+        <!-- GENRE -->
+        <LinearLayout
+            android:id="@+id/layoutGenre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <RelativeLayout android:id="@+id/rowMetal" android:layout_width="match_parent" android:layout_height="60dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:text="Metal" android:textColor="#FFFFFF" android:textSize="16sp" />
+                <ImageView android:id="@+id/uncheckMetal" android:layout_width="22dp" android:layout_height="22dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_circle_outline" />
+                <ImageView android:id="@+id/checkMetal" android:layout_width="24dp" android:layout_height="24dp" android:layout_alignParentEnd="true" android:layout_centerVertical="true" android:src="@drawable/ic_dot_white" app:tint="#9345FF" android:visibility="gone"/>
+            </RelativeLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#1AFFFFFF" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnApplyFilter"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="20dp"
+        android:text="Simpan &amp; Terapkan"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        app:backgroundTint="#9345FF"
+        app:cornerRadius="15dp" />
+</LinearLayout>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tambah Event"
+                android:textColor="#FFFFFF"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/btnCloseAdd"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/bg_circle_button"
+                android:contentDescription="Close"
+                android:padding="10dp"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="#FF4B4B" />
+
+        </RelativeLayout>
+
+        <!-- TITLE -->
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:hint="Judul Konser"
+            android:inputType="text"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+
+        <!-- ARTIST -->
+        <EditText
+            android:id="@+id/etArtist"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:hint="Artis"
+            android:inputType="text"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+
+        <!-- PRICE -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:hint="Harga (Rp 500.000)"
+            android:inputType="number"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+        <!-- STOCK -->
+        <EditText
+            android:id="@+id/etStock"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:hint="Stok Tiket"
+            android:inputType="number"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+
+        <!-- DATE & TIME -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etDate"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_search"
+                android:hint="Pilih Tanggal"
+                android:inputType="none"
+                android:clickable="true"
+                android:focusable="false"
+                android:paddingHorizontal="15dp"
+                android:textColor="#FFF"
+                android:textColorHint="#757575" />
+
+            <EditText
+                android:id="@+id/etTime"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_search"
+                android:hint="Jam"
+                android:inputType="time"
+                android:paddingHorizontal="15dp"
+                android:textColor="#FFF"
+                android:textColorHint="#757575" />
+
+        </LinearLayout>
+
+        <!-- LOCATION -->
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:hint="Lokasi"
+            android:inputType="text"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+
+        <!-- CATEGORY -->
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:hint="Kategori"
+            android:inputType="text"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+
+        <!-- STATUS SELECTION (ACTIVE / INACTIVE) -->
+        <Spinner
+            android:id="@+id/spStatus"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:paddingHorizontal="15dp"
+            android:popupBackground="#1A1B23"
+            android:spinnerMode="dropdown" />
+
+        <!-- DESCRIPTION -->
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_search"
+            android:gravity="top"
+            android:hint="Deskripsi"
+            android:inputType="textMultiLine"
+            android:padding="15dp"
+            android:textColor="#FFF"
+            android:textColorHint="#757575" />
+
+        <!-- PREVIEW -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="12dp"
+            app:cardBackgroundColor="#1A1B23"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#9345FF"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:id="@+id/imgPreviewEvent"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@android:color/transparent" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- PICK IMAGE -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="15dp"
+            android:text="Pilih Gambar"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#9345FF"
+            app:cornerRadius="15dp" />
+
+        <!-- IMAGE NAME -->
+        <EditText
+            android:id="@+id/etImageName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/bg_search"
+            android:enabled="false"
+            android:hint="Nama gambar"
+            android:paddingHorizontal="15dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#757575" />
+
+        <!-- SAVE -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveEvent"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="SIMPAN EVENT"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="#9345FF"
+            app:cornerRadius="15dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg_dark">#12122B</color>
+    <color name="card_bg">#1E1E3F</color>
+    <color name="primary_purple">#A855F7</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#B3B3B3</color>
+</resources>
