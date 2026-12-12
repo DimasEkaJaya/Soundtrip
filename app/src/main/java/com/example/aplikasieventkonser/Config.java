@@ -1,7 +1,7 @@
 package com.example.aplikasieventkonser;
 
 public class Config {
-    public static final String BASE_URL = "http://192.168.0.105/soundtrip/";
+    public static final String BASE_URL = "http://192.168.0.104/soundtrip/";
     
     public static final String URL_ADMIN_REPORT = BASE_URL + "admin_report.php";
     public static final String URL_UPLOADS = BASE_URL + "uploads/";
